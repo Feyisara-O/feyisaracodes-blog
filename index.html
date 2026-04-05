@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>FeyisaraCodes — Frontend Craft, Design & the Work Between</title>
+  <meta name="description" content="Feyisara writes about luxury UI, vanilla JavaScript, and frontend craft that commands premium rates.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Feyisara Codes">
+  <meta property="og:description" content="Frontend craft, design & the work between.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://feyisara-o.github.io/feyisara-writes">
+
+  <!-- Fonts: non-blocking load -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Lora:ital,wght@0,400;0,500;1,400&display=swap"
+    rel="stylesheet"
+    media="print"
+    onload="this.media='all'"
+  >
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  </noscript>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav__logo" id="nav-logo">Feyisara<span>Codes</span></div>
+    <div class="nav__links">
+      <a href="#articles" id="nav-articles">Articles</a>
+      <a href="#notes" id="nav-notes">Notes</a>
+      <a href="#about" id="nav-about">About</a>
+      <button id="theme-toggle" aria-label="Toggle dark mode">◑</button>
+    </div>
+  </nav>
+
+  <!-- MAIN (SPA content renders here) -->
+  <main id="main-content"></main>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2025 FeyisaraCodes</span>
+    <nav>
+      <a href="#" id="footer-articles">Articles</a>
+      <a href="#" id="footer-notes">Notes</a>
+      <a href="https://feyisara-o.github.io" target="_blank" rel="noopener">Portfolio</a>
+    </nav>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="data.js" defer></script>
+  <script src="router.js" defer></script>
+  <script src="app.js" defer></script>
+
+</body>
+</html>
