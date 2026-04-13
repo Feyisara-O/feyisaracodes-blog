@@ -141,7 +141,7 @@ const App = {
       <!-- PORTFOLIO STRIP -->
       <section class="portfolio-strip">
         <span>Building with FeyisaraCodes →</span>
-        <a href="https://feyisara-o.github.io" target="_blank" rel="noopener">View portfolio</a>
+        <a href="https://feyisara-o.github.io/feyisara-porfolio/" target="_blank" rel="noopener">View portfolio</a>
       </section>
     `;
 

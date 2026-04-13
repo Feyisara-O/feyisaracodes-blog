@@ -2,7 +2,7 @@
 
 A production-quality editorial blog built for thought leadership and client attraction. No frameworks. No dependencies. Vanilla HTML, CSS, and JavaScript.
 
-**Live:** [feyisara-o.github.io/feyisara-writes](https://feyisara-o.github.io/feyisara-writes)
+**Live:** [feyisara-o.github.io/feyisara-writes](https://feyisara-o.github.io/feyisaracodes-blog/)
 
 ---
 
@@ -83,4 +83,5 @@ For notes, use `type: "note"` and omit `image`, `tag`, `tagColor`, `featured`, a
 
 ---
 
-Built by [FeyisaraCodes](https://feyisara-o.github.io)
+Built by [FeyisaraCodes]
+[Portfolio](https://feyisara-o.github.io/feyisara-porfolio/) · [LinkedIn](https://www.linkedin.com/in/mofeyisara-okunola-73121b277?utm_source=share_via&utm_content=profile&utm_medium=member_android) · [Upwork](https://upwork.com/your-profile)
